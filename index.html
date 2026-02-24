@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Holi Special Recharge Offer</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background: linear-gradient(135deg,#ff0080,#ff8c00,#40e0d0);
+    background-size: 300% 300%;
+    animation: bgMove 8s infinite alternate;
+    overflow:hidden;
+    color:white;
+}
+
+@keyframes bgMove{
+    0%{background-position:left;}
+    100%{background-position:right;}
+}
+
+.container{
+    background: rgba(0,0,0,0.6);
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 0 40px #ff00ff;
+    max-width:500px;
+}
+
+h1{
+    font-size:28px;
+    font-weight:900;
+    text-transform:uppercase;
+    text-shadow:0 0 10px #fff,0 0 20px #ff0,0 0 30px #f0f;
+    margin-bottom:20px;
+}
+
+.offer{
+    font-size:18px;
+    margin-bottom:20px;
+    text-shadow:0 0 5px #fff;
+}
+
+.highlight{
+    color:#ffea00;
+    font-weight:bold;
+    text-shadow:0 0 10px #ffea00;
+}
+
+button{
+    margin:10px;
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    font-size:16px;
+    cursor:pointer;
+    font-weight:bold;
+    color:white;
+    background: linear-gradient(45deg,#ff0066,#ffcc00);
+    box-shadow:0 0 10px #fff,0 0 20px #ff00ff;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 20px #fff,0 0 40px #ff00ff;
+}
+
+.badge{
+    background:red;
+    padding:8px 15px;
+    border-radius:50px;
+    font-size:14px;
+    display:inline-block;
+    margin-bottom:15px;
+    box-shadow:0 0 15px yellow;
+}
+
+.footer{
+    margin-top:20px;
+    font-size:14px;
+    opacity:0.8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="badge">🎉 Holi Special Offer 🎨</div>
+
+<h1>Free Recharge Offer</h1>
+
+<p class="offer">
+10 लोगों को हमारे WhatsApp Channel में Join करवाओ <br>
+Website के माध्यम से <br>
+<span class="highlight">www.updatesphere.in</span> <br><br>
+और पाओ ₹50 से ₹500 तक का FREE Recharge 🎁
+</p>
+
+<button onclick="visitSite()">Visit Website</button>
+<button onclick="shareWhatsApp()">Share with Friends</button>
+<button onclick="shareAnand()">Share with Anand</button>
+
+<div class="footer">
+Limited Time Holi Offer 💥
+</div>
+
+</div>
+
+<script>
+function visitSite(){
+    window.location.href="https://www.updatesphere.in";
+}
+
+function shareWhatsApp(){
+    let msg="🎉 Holi Special Offer 🎨\n10 लोगों को Join करवाओ और पाओ ₹50-₹500 Free Recharge!\nVisit: https://www.updatesphere.in";
+    window.open("https://wa.me/?text="+encodeURIComponent(msg));
+}
+
+function shareAnand(){
+    let msg="Anand ji, maine 10 log join kar diye hain. Please recharge kar dijiye 🎁";
+    window.open("https://wa.me/?text="+encodeURIComponent(msg));
+}
+</script>
+
+</body>
+</html>
